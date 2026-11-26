@@ -1,4 +1,4 @@
-# Mouse Media
+# Mouse Plus
 
 Control volume and media playback directly from your mouse using **Caps Lock** as a media mode toggle.
 
@@ -18,7 +18,7 @@ Turn your mouse into a lightweight media controller without interrupting normal 
 
 ## How It Works
 
-Mouse Media only activates when **Caps Lock is enabled**.
+Mouse Plus only activates when **Caps Lock is enabled**.
 
 ### Media Mode (Caps Lock ON)
 
@@ -60,7 +60,7 @@ Done.
 
 ## Usage
 
-1. Launch Mouse Media
+1. Launch Mouse Plus
 2. Enable **Caps Lock**
 3. Use mouse controls for media
 4. Disable **Caps Lock** to return to normal mouse behavior
@@ -71,11 +71,11 @@ Done.
 - Listening to music → skip tracks from mouse buttons
 - Gaming or browsing → disable Caps Lock and regain default controls
 
-## Why Mouse Media?
+## Why Mouse Plus?
 
 Most mice already have enough buttons to act as a media controller.
 
-Mouse Media adds that functionality without:
+Mouse Plus adds that functionality without:
 - replacing existing behavior permanently
 - requiring keyboard shortcuts
 - installing bloated software
