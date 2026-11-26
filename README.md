@@ -44,8 +44,8 @@ No interruptions. No remapping unless media mode is active.
 
 ### Download
 
-1. Download **`mouseplus.exe`** from the main repository.
-2. Run the `.exe` file.
+1. Download the [latest release](https://github.com/rvvvk/Mouseplus/releases) of **`mouseplus.exe`**.
+2. Place the `.exe` file on your `shell:startup` & run it.
 
 Done.
 
